@@ -1,0 +1,4 @@
+discord.py>=2.4.0
+
+[dev]
+pytest>=8.0.0

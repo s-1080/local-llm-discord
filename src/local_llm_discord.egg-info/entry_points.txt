@@ -1,0 +1,2 @@
+[console_scripts]
+local-llm-discord = local_llm_discord.main:main

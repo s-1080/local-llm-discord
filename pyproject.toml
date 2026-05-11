@@ -1,0 +1,22 @@
+[project]
+name = "local-llm-discord"
+version = "0.1.0"
+description = "Discord frontend for a local LLM with short-term and long-term memory."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "discord.py>=2.4.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0.0",
+]
+
+[project.scripts]
+local-llm-discord = "local_llm_discord.main:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
